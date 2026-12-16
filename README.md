@@ -1,7 +1,7 @@
 # Film scans where Crop to Frame (PR 5786) misses the frame
 
 109 camera scans (DNG, full size, about 9500 x 6300 pixels) of 35 mm and 120 film: colour negative, black-and-white
-negative and slide. Each is a scan on which `crop.toFilmFrame` (branch head `a2d938ecf`) is more than
+negative and slide. Each is a scan on which `crop.toFilmFrame` is more than
 4 % off on some edge of the crop (at `a2d938ecf`), while the crop by hand is known. They are a selection of such scans, not all of them.
 
 - `truth.json`: the hand-corrected crop per scan: `rect` = `[x0, y0, x1, y1]` normalized in the straightened
