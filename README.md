@@ -2,7 +2,7 @@
 
 109 camera scans (DNG, full size, about 9500 x 6300 pixels) of 35 mm and 120 film: colour negative, black-and-white
 negative and slide. Each is a scan on which `crop.toFilmFrame` (branch head `a2d938ecf`) is more than
-4 % off on some edge of the crop, while the crop by hand is known.
+4 % off on some edge of the crop (at `a2d938ecf`), while the crop by hand is known. They are a selection of such scans, not all of them.
 
 - `truth.json`: the hand-corrected crop per scan: `rect` = `[x0, y0, x1, y1]` normalized in the straightened
   frame, `angle` in degrees, `film` = `negative`, `bw` or `slide`.
@@ -15,6 +15,12 @@ negative and slide. Each is a scan on which `crop.toFilmFrame` (branch head `a2d
 
 Errors are the largest difference of any edge of the rect to the truth, as a share of the scan.
 `crop.toFilmFrame` reads the preview-size copy of the scan (2376 x 1584), so `preview_w`/`preview_h` give the size it saw.
+
+## Download
+
+The 109 DNGs are the assets of the release `v1`:
+https://github.com/FotoFieber/lightcraft-filmscan-corpus/releases/tag/v1 (about 6 GB). Put them in one
+folder next to `truth.json`; the file names are the keys of `truth.json` and the first column of `examples.csv`.
 
 ## Provenance and changes
 
