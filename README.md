@@ -10,6 +10,8 @@ negative and slide. Each is a scan on which `crop.toFilmFrame` is more than
   rotated, or were a chosen part of the picture. `ref_*` is the picture frame, 1 % of the short side inside its edge;
   `ref_source` is `measured` (from the frame's edges, without any detector's result) or `hand`. `err_*` is the largest edge
   difference, 1 = declined. Left out: ex058, ex076, ex078, ex160 and ex161 of the public scans, and eight others.
+- `crop-to-frame-355-frame-pr7143-5bf1686ce.csv`: the same references and columns with the results of the pull request at
+  `5bf1686ce` (2026-12-28); `err_auto_main`, `err_holder_main` and `err_zap` are unchanged from the file above.
 - `truth.json`: the hand-corrected crop per scan: `rect` = `[x0, y0, x1, y1]` normalized in the straightened
   frame, `angle` in degrees, `film` = `negative`, `bw` or `slide`.
 - `examples.csv`: per scan the film, a failure class, the truth, the result of `crop.toFilmFrame` and of
